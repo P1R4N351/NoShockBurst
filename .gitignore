@@ -1,0 +1,15 @@
+build/
+sdkconfig
+sdkconfig.old
+*.o
+*.su
+*.bundle
+.DS_Store
+build/
+sdkconfig
+sdkconfig.old
+tests/droneid_test
+build/
+sdkconfig
+sdkconfig.old
+tests/sb_test
